@@ -37,7 +37,7 @@ const aboutMe = {
 
 ### 📊 GitHub Stats
 
-![GitHub Stats](https://github-readme-stats-ldwerhnag-afifurrozaqs-projects.vercel.app/api?username=afifurrozaq&show_icons=true&theme=radical&hide_border=true&include_all_commits=true&count_private=true)
+![GitHub Stats](https://github-readme-stats-ldwerhnag-afifurrozaqs-projects.vercel.app/api?username=afifurrozaq&show_icons=true&theme=radical&hide_border=true&include_all_commits=true&count_private=true&cache_seconds=86400&v=1)
 
 ### 🔥 Streak Stats
 
@@ -45,7 +45,7 @@ const aboutMe = {
 
 ### 💻 Top Languages
 
-![Top Langs](https://github-readme-stats-ldwerhnag-afifurrozaqs-projects.vercel.app/api/top-langs/?username=afifurrozaq&layout=compact&theme=radical&hide_border=true)
+![Top Langs](https://github-readme-stats-ldwerhnag-afifurrozaqs-projects.vercel.app/api/top-langs/?username=afifurrozaq&layout=compact&theme=radical&hide_border=true&cache_seconds=86400&v=1)
 
 </div>
 
