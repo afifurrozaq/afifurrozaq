@@ -21,7 +21,7 @@ const aboutMe = {
   passion: ["Android", "Web", "Open Source", "Learning"],
   tech: ["Java", "Kotlin", "JavaScript", "React", "Flutter"],
   saatIni: "Membangun solusi digital yang bermanfaat",
-  funFact: "☕ Code tanpa kopi itu seperti hari tanpa matahari",
+  funFact: "Code with AI itu bukan mengurangi skill tapi untuk memvalidasi dan berkolaborasi",
 };
 ```
 
@@ -141,6 +141,6 @@ const aboutMe = {
 
 ![Visitor Badge](https://komarev.com/ghpvc/?username=afifurrozaq&style=flat-square&color=blueviolet)
 
-**⭐ Dari Indonesia dengan ❤️**
+**⭐ From Indonesia **
 
 </div>
