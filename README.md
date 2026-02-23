@@ -21,7 +21,7 @@ const aboutMe = {
   passion: ["Android", "Web", "Open Source", "Learning"],
   tech: ["Java", "Kotlin", "JavaScript", "React", "Flutter"],
   saatIni: "Membangun solusi digital yang bermanfaat",
-  funFact: "Code with AI itu bukan mengurangi skill tapi untuk memvalidasi dan berkolaborasi",
+  funFact: "☕ Code tanpa kopi itu seperti hari tanpa matahari",
 };
 ```
 
@@ -37,7 +37,7 @@ const aboutMe = {
 
 ### 📊 GitHub Stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=afifurrozaq&show_icons=true&theme=radical&hide_border=true&include_all_commits=true&count_private=true)
+![GitHub Stats](https://github-readme-stats-ldwerhnag-afifurrozaqs-projects.vercel.app/api?username=afifurrozaq&show_icons=true&theme=radical&hide_border=true&include_all_commits=true&count_private=true)
 
 ### 🔥 Streak Stats
 
@@ -45,7 +45,7 @@ const aboutMe = {
 
 ### 💻 Top Languages
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=afifurrozaq&layout=compact&theme=radical&hide_border=true)
+![Top Langs](https://github-readme-stats-ldwerhnag-afifurrozaqs-projects.vercel.app/api/top-langs/?username=afifurrozaq&layout=compact&theme=radical&hide_border=true)
 
 </div>
 
@@ -114,11 +114,11 @@ const aboutMe = {
 
 <div align="center">
 
-[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=afifurrozaq&repo=Kepepet&theme=radical&hide_border=true&cache_seconds=86400)](https://github.com/afifurrozaq/Kepepet)
-[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=afifurrozaq&repo=countdown-react-js&theme=radical&hide_border=true&cache_seconds=86400)](https://github.com/afifurrozaq/countdown-react-js)
+[![Readme Card](https://github-readme-stats-ldwerhnag-afifurrozaqs-projects.vercel.app/api/pin/?username=afifurrozaq&repo=Kepepet&theme=radical&hide_border=true&cache_seconds=86400)](https://github.com/afifurrozaq/Kepepet)
+[![Readme Card](https://github-readme-stats-ldwerhnag-afifurrozaqs-projects.vercel.app/api/pin/?username=afifurrozaq&repo=countdown-react-js&theme=radical&hide_border=true&cache_seconds=86400)](https://github.com/afifurrozaq/countdown-react-js)
 
-[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=afifurrozaq&repo=KotlinCurrentLatLng&theme=radical&hide_border=true&cache_seconds=86400)](https://github.com/afifurrozaq/KotlinCurrentLatLng)
-[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=afifurrozaq&repo=Sensor-Master&theme=radical&hide_border=true&cache_seconds=86400)](https://github.com/afifurrozaq/Sensor-Master)
+[![Readme Card](https://github-readme-stats-ldwerhnag-afifurrozaqs-projects.vercel.app/api/pin/?username=afifurrozaq&repo=KotlinCurrentLatLng&theme=radical&hide_border=true&cache_seconds=86400)](https://github.com/afifurrozaq/KotlinCurrentLatLng)
+[![Readme Card](https://github-readme-stats-ldwerhnag-afifurrozaqs-projects.vercel.app/api/pin/?username=afifurrozaq&repo=Sensor-Master&theme=radical&hide_border=true&cache_seconds=86400)](https://github.com/afifurrozaq/Sensor-Master)
 
 </div>
 
@@ -141,6 +141,6 @@ const aboutMe = {
 
 ![Visitor Badge](https://komarev.com/ghpvc/?username=afifurrozaq&style=flat-square&color=blueviolet)
 
-**⭐ From Indonesia **
+**⭐ Dari Indonesia dengan ❤️**
 
 </div>
