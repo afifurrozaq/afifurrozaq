@@ -2,7 +2,7 @@
 
 # 👋 Halo, Saya Afif Rozaq
 
-### Software Developer @ Astra International · Jakarta, Indonesia
+### Senior Software Developer @ Astra International · Jakarta, Indonesia
 
 [![GitHub](https://img.shields.io/badge/GitHub-171515?style=for-the-badge&logo=github&logoColor=white)](https://github.com/afifurrozaq)
 [![Medium](https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@afifurrozaq)
@@ -15,13 +15,11 @@
 
 ```javascript
 const aboutMe = {
-  nama: "Afif Rozaq",
-  role: "Software Developer @ Astra International",
+  nama: "Afifur Rozaq",
+  role: "Senior Software Developer @ Astra International",
   lokasi: "Jakarta, Indonesia",
   passion: ["Android", "Web", "Open Source", "Learning"],
   tech: ["Java", "Kotlin", "JavaScript", "React", "Flutter"],
-  saatIni: "Membangun solusi digital yang bermanfaat",
-  funFact: "☕ Code tanpa kopi itu seperti hari tanpa matahari",
 };
 ```
 
