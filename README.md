@@ -1,6 +1,6 @@
 <div align="center">
 
-# 👋 Halo, Saya Afif Rozaq
+# 👋 Halo, Saya Afifur Rozaq
 
 ### Senior Software Developer @ Astra International · Jakarta, Indonesia
 
@@ -139,6 +139,5 @@ const aboutMe = {
 
 ![Visitor Badge](https://komarev.com/ghpvc/?username=afifurrozaq&style=flat-square&color=blueviolet)
 
-**⭐ Dari Indonesia dengan ❤️**
 
 </div>
