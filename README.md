@@ -2,7 +2,7 @@
 
 # 👋 Halo, Saya Afifur Rozaq
 
-### Senior Software Developer @ Astra International · Jakarta, Indonesia
+### Lead Fullstack Developer @ Indosat Ooredoo Hutchison · Jakarta, Indonesia
 
 [![GitHub](https://img.shields.io/badge/GitHub-171515?style=for-the-badge&logo=github&logoColor=white)](https://github.com/afifurrozaq)
 [![Medium](https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@afifurrozaq)
@@ -16,7 +16,7 @@
 ```javascript
 const aboutMe = {
   nama: "Afifur Rozaq",
-  role: "Senior Software Developer @ Astra International",
+  role: "Lead Fullstack Developer @ Indosat Ooredoo Hutchison",
   lokasi: "Jakarta, Indonesia",
   passion: ["Android", "Web", "Open Source", "Learning"],
   tech: ["Java", "Kotlin", "JavaScript", "React", "Flutter"],
